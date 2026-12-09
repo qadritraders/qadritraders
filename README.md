@@ -1,16 +1,35 @@
-## Hi there 👋
+# Qadri Traders
 
-<!--
-**qadritraders/qadritraders** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Global import & sourcing partner** · Lahore, Pakistan
+Tailoring & garment accessories · Consumer tech · Furniture · Beauty · Fashion · Home decor
 
-Here are some ideas to get you started:
+Sourcing from China since the late 1990s.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## What we do
+
+We supply B2B buyers — textile manufacturers, premium fashion brands,
+distributors, and import/export intermediaries — across a curated
+mega-directory of categories.
+
+**Core specialty:** buttons, needles, threads, zippers, laces, interlinings,
+machinery parts.
+
+**Broader catalogue:** mobile accessories, consumer tech, luxury furniture,
+beauty & makeup wholesale, fashion accessories, home decor.
+
+---
+
+## Links
+
+- 🌐 **Website** — [qadri-traders.vercel.app](https://qadri-traders.vercel.app/)
+- 📘 **Facebook** — [Qadri Traders](https://web.facebook.com/profile.php?id=61597016115182)
+- 📸 **Instagram** — [@qadri.traders.181722](https://instagram.com/qadri.traders.181722)
+- 🎵 **TikTok** — [@qadritraders181722](https://tiktok.com/@qadritraders181722)
+- ▶️ **YouTube** — [@Qadri-Traders](https://youtube.com/@Qadri-Traders)
+- 💬 **WhatsApp Channel** — [Join](https://whatsapp.com/channel/0029VbEGYVt2Jl8HwsmmKN40)
+
+---
+
+<sub>© Qadri Traders, Lahore, Pakistan. All rights reserved.</sub>
